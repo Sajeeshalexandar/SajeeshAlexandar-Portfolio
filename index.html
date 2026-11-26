@@ -19,6 +19,8 @@
 </head>
 
 <body>
+
+    <!-- ===== HEADER ===== -->
     <header class="header">
         <a href="#home" class="logo">
             Sajeesh<span>Alexandar</span>
@@ -34,10 +36,11 @@
         <button class="gradient-btn"><a href="#contact1">Contact me</a></button>
     </header>
 
+    <!-- ===== HOME ===== -->
     <section class="home" id="home">
         <div class="home-content">
             <h1>Hi, It's <span>Sajeesh</span></h1>
-            <h3>I'm a <span>Web Developer</span></h3>
+            <h3>I'm a <span class="typing-text">Web Developer</span></h3>
             <p>I build responsive, modern, and user-friendly websites that help businesses establish a strong online
                 presence and achieve their digital goals.
             </p>
@@ -65,10 +68,12 @@
             </div>
         </div>
         <div class="home-image">
+            <div class="img-ring"></div>
             <img class="h-img" src="zatrix.jpg" alt="Portrait of Sajeesh Alexandar">
         </div>
     </section>
 
+    <!-- ===== ABOUT ===== -->
     <section class="about" id="about1">
         <div class="about-img">
             <img src="zatrix.jpg" alt="Sajeesh Alexandar working">
@@ -82,6 +87,7 @@
         </div>
     </section>
 
+    <!-- ===== SKILLS ===== -->
     <section class="skills" id="skills">
         <h2 class="heading">My <span>Skills</span></h2>
 
@@ -93,57 +99,57 @@
 
                 <div class="skills-container">
 
-                    <div class="skill-card">
+                    <div class="skill-card" style="--i:1">
                         <i class="fa-brands fa-html5"></i>
                         <h4>HTML5</h4>
                     </div>
 
-                    <div class="skill-card">
+                    <div class="skill-card" style="--i:2">
                         <i class="fa-brands fa-css3-alt"></i>
                         <h4>CSS3</h4>
                     </div>
 
-                    <div class="skill-card">
+                    <div class="skill-card" style="--i:3">
                         <i class="fa-brands fa-js"></i>
                         <h4>JavaScript</h4>
                     </div>
 
-                    <div class="skill-card">
+                    <div class="skill-card" style="--i:4">
                         <i class="fa-brands fa-react"></i>
                         <h4>React</h4>
                     </div>
 
-                    <div class="skill-card">
+                    <div class="skill-card" style="--i:5">
                         <i class="fa-brands fa-bootstrap"></i>
                         <h4>Bootstrap</h4>
                     </div>
 
-                    <div class="skill-card">
+                    <div class="skill-card" style="--i:6">
                         <i class="fa-solid fa-code"></i>
                         <h4>jQuery</h4>
                     </div>
 
-                    <div class="skill-card">
+                    <div class="skill-card" style="--i:7">
                         <i class="fa-brands fa-python"></i>
                         <h4>Python</h4>
                     </div>
 
-                    <div class="skill-card">
+                    <div class="skill-card" style="--i:8">
                         <i class="fa-solid fa-database"></i>
                         <h4>SQL</h4>
                     </div>
 
-                    <div class="skill-card">
+                    <div class="skill-card" style="--i:9">
                         <i class="fa-brands fa-git-alt"></i>
                         <h4>Git</h4>
                     </div>
 
-                    <div class="skill-card">
+                    <div class="skill-card" style="--i:10">
                         <i class="fa-brands fa-github"></i>
                         <h4>GitHub</h4>
                     </div>
 
-                    <div class="skill-card">
+                    <div class="skill-card" style="--i:11">
                         <i class="fa-solid fa-server"></i>
                         <h4>Django</h4>
                     </div>
@@ -201,13 +207,14 @@
 
     </section>
 
+    <!-- ===== SERVICES ===== -->
     <section class="services" id="services1">
         <h2 class="heading">Services</h2>
         <div class="service-container">
             <div class="service-box">
                 <div class="service-info">
                     <i class="fa-brands fa-figma"></i>
-                    <h4>UI & UX</h4>
+                    <h4>UI &amp; UX</h4>
                     <p>I design clean, intuitive, and user-centered interfaces that enhance usability and deliver
                         engaging digital experiences. Every design is crafted to balance aesthetics with
                         functionality.
@@ -234,93 +241,208 @@
         </div>
     </section>
 
+    <!-- ===== PROJECTS ===== -->
     <section class="projects" id="projects1">
         <h2 class="heading">Projects</h2>
         <div class="project-box">
+
+            <!-- NEW: Hospital Management SaaS -->
+            <div class="content featured">
+                <div class="project-card">
+                    <div class="project-img-wrap">
+                        <img src="hospitalManagement.png" alt="Screenshot of Hospital Management SaaS">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="https://hospital-management-saas-disk.onrender.com/" target="_blank" rel="noopener noreferrer" class="overlay-btn" aria-label="Live Demo">
+                                    <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo
+                                </a>
+                                <a href="https://github.com/Sajeeshalexandar/Hospital" target="_blank" rel="noopener noreferrer" class="overlay-btn" aria-label="GitHub Repository">
+                                    <i class="fa-brands fa-github"></i> GitHub
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-tags">
+                        <span>Python</span><span>Django</span><span>SaaS</span><span>REST API</span>
+                    </div>
+                    <h3>Hospital Management SaaS</h3>
+                    <p>A full-featured hospital management platform where doctors consult patients online and patients
+                        can find doctors and hospitals. Includes complete CRUD operations for Super Admin, Hospital
+                        Admin, Doctor, Patient, and Receptionist roles.
+                    </p>
+                </div>
+            </div>
+
+            <!-- NEW: Scope India Clone -->
             <div class="content">
                 <div class="project-card">
-                    <img src="cardflipGame.png" alt="Screenshot of the Card Flip Memory Game">
+                    <div class="project-img-wrap">
+                        <img src="scopeIndiaClone.png" alt="Screenshot of Scope India Website Clone">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="https://scopeindia-website.onrender.com/" target="_blank" rel="noopener noreferrer" class="overlay-btn" aria-label="Live Demo">
+                                    <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo
+                                </a>
+                                <a href="https://github.com/Sajeeshalexandar/ScopeIndia_Website" target="_blank" rel="noopener noreferrer" class="overlay-btn" aria-label="GitHub Repository">
+                                    <i class="fa-brands fa-github"></i> GitHub
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-tags">
+                        <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Student Portal</span>
+                    </div>
+                    <h3>Scope India Clone</h3>
+                    <p>A faithful clone of the Scope India institutional website, complete with a student portal for
+                        course discovery, admissions information, and academic resources.</p>
+                </div>
+            </div>
+
+            <!-- Card Flip Memory Game -->
+            <div class="content">
+                <div class="project-card">
+                    <div class="project-img-wrap">
+                        <img src="cardflipGame.png" alt="Screenshot of the Card Flip Memory Game">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="https://github.com/Sajeeshalexandar/myProjects/blob/SajeeshAlexandar/CardFlipGame.html" target="_blank" rel="noopener noreferrer" class="overlay-btn" aria-label="GitHub Repository">
+                                    <i class="fa-brands fa-github"></i> GitHub
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-tags">
+                        <span>HTML</span><span>CSS</span><span>JavaScript</span>
+                    </div>
                     <h3>Card Flip Memory Game</h3>
                     <p>A fun and interactive memory card game built using HTML, CSS, and JavaScript. Players flip
                         cards to find matching pairs while improving memory and concentration. Features smooth
                         animations, responsive design, and engaging gameplay.
                     </p>
-                    <div class="btn"><a
-                            href="https://github.com/Sajeeshalexandar/myProjects/blob/SajeeshAlexandar/CardFlipGame.html">Review</a>
-                    </div>
                 </div>
             </div>
 
+            <!-- Interactive Quiz Application -->
             <div class="content">
                 <div class="project-card">
-                    <img src="QuizzApp.png" alt="Screenshot of the Interactive Quiz Application">
+                    <div class="project-img-wrap">
+                        <img src="QuizzApp.png" alt="Screenshot of the Interactive Quiz Application">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="https://github.com/Sajeeshalexandar/myProjects/blob/SajeeshAlexandar/QuizApp.html" target="_blank" rel="noopener noreferrer" class="overlay-btn" aria-label="GitHub Repository">
+                                    <i class="fa-brands fa-github"></i> GitHub
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-tags">
+                        <span>HTML</span><span>CSS</span><span>JavaScript</span>
+                    </div>
                     <h3>Interactive Quiz Application</h3>
                     <p>A responsive quiz application developed with HTML, CSS, and JavaScript. It presents
                         multiple-choice questions, tracks scores in real time, provides instant feedback, and
                         delivers the final result after completion.
                     </p>
-                    <div class="btn"><a
-                            href="https://github.com/Sajeeshalexandar/myProjects/blob/SajeeshAlexandar/QuizApp.html">Review</a>
-                    </div>
                 </div>
             </div>
 
+            <!-- Dynamic ID Card Generator -->
             <div class="content">
                 <div class="project-card">
-                    <img src="dynamicIdCard.png" alt="Screenshot of the Dynamic ID Card Generator">
+                    <div class="project-img-wrap">
+                        <img src="dynamicIdCard.png" alt="Screenshot of the Dynamic ID Card Generator">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="https://github.com/Sajeeshalexandar/myProjects/blob/SajeeshAlexandar/jQueryIDcard.html" target="_blank" rel="noopener noreferrer" class="overlay-btn" aria-label="GitHub Repository">
+                                    <i class="fa-brands fa-github"></i> GitHub
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-tags">
+                        <span>HTML</span><span>CSS</span><span>jQuery</span>
+                    </div>
                     <h3>Dynamic ID Card Generator</h3>
                     <p>A web application that generates professional-looking ID cards using user input. Built with
                         HTML, CSS, JavaScript, and jQuery, it allows users to enter personal details and instantly
                         preview a customized ID card.</p>
-                    <div class="btn"><a
-                            href="https://github.com/Sajeeshalexandar/myProjects/blob/SajeeshAlexandar/jQueryIDcard.html">Review</a>
-                    </div>
                 </div>
             </div>
 
+            <!-- Balloon Pop Arcade Game -->
             <div class="content">
                 <div class="project-card">
-                    <img src="BaloonPop.png" alt="Screenshot of the Balloon Pop Arcade Game">
+                    <div class="project-img-wrap">
+                        <img src="BaloonPop.png" alt="Screenshot of the Balloon Pop Arcade Game">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="https://github.com/Sajeeshalexandar/myProjects/blob/SajeeshAlexandar/popBaloonGame.html" target="_blank" rel="noopener noreferrer" class="overlay-btn" aria-label="GitHub Repository">
+                                    <i class="fa-brands fa-github"></i> GitHub
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-tags">
+                        <span>HTML</span><span>CSS</span><span>JavaScript</span>
+                    </div>
                     <h3>Balloon Pop Arcade Game</h3>
                     <p>A simple and entertaining browser game where players pop balloons to earn points before time
                         runs out. Developed using HTML, CSS, and JavaScript with smooth animations and score
                         tracking.</p>
-                    <div class="btn"><a
-                            href="https://github.com/Sajeeshalexandar/myProjects/blob/SajeeshAlexandar/popBaloonGame.html">Review</a>
-                    </div>
                 </div>
             </div>
 
+            <!-- Todo List Manager -->
             <div class="content">
                 <div class="project-card">
-                    <img src="TodoApp.png" alt="Screenshot of the Todo List Manager">
+                    <div class="project-img-wrap">
+                        <img src="TodoApp.png" alt="Screenshot of the Todo List Manager">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="https://github.com/Sajeeshalexandar/myProjects/blob/SajeeshAlexandar/todoList.html" target="_blank" rel="noopener noreferrer" class="overlay-btn" aria-label="GitHub Repository">
+                                    <i class="fa-brands fa-github"></i> GitHub
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-tags">
+                        <span>HTML</span><span>CSS</span><span>JavaScript</span>
+                    </div>
                     <h3>Todo List Manager</h3>
                     <p>A clean and user-friendly task management application built with HTML, CSS, and JavaScript.
                         Users can add, edit, delete, and organize daily tasks, making productivity simple and
                         efficient.
                     </p>
-                    <div class="btn"><a
-                            href="https://github.com/Sajeeshalexandar/myProjects/blob/SajeeshAlexandar/todoList.html">Review</a>
-                    </div>
                 </div>
             </div>
 
+            <!-- PetHub -->
             <div class="content">
                 <div class="project-card">
-                    <img src="petApp.png" alt="Screenshot of the PetHub pet shop website">
+                    <div class="project-img-wrap">
+                        <img src="petApp.png" alt="Screenshot of the PetHub pet shop website">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="https://github.com/Sajeeshalexandar/ReactProjects/tree/master/src/PetHub" target="_blank" rel="noopener noreferrer" class="overlay-btn" aria-label="GitHub Repository">
+                                    <i class="fa-brands fa-github"></i> GitHub
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-tags">
+                        <span>React</span><span>CSS</span><span>JavaScript</span>
+                    </div>
                     <h3>PetHub – Pet Shop Website</h3>
                     <p>A modern React-based pet shop website featuring an attractive user interface for browsing pets
                         and pet products. Designed with reusable React components, responsive layouts, and a clean
                         shopping experience.</p>
-                    <div class="btn"><a
-                            href="https://github.com/Sajeeshalexandar/ReactProjects/tree/master/src/PetHub">Review</a>
-                    </div>
                 </div>
             </div>
 
         </div>
     </section>
 
+    <!-- ===== CONTACT ===== -->
     <section class="contact" id="contact1">
         <h2 class="heading">Contact <span>Me</span></h2>
         <form id="contactForm" method="POST">
@@ -338,6 +460,7 @@
         </form>
     </section>
 
+    <!-- ===== FOOTER ===== -->
     <footer class="footer">
         <div class="social-icons">
             <a href="https://github.com/Sajeeshalexandar" target="_blank" rel="noopener noreferrer"
@@ -357,21 +480,21 @@
             </a>
         </div>
         <ul class="list">
-            <li><a href="#home">FAQ</a></li>
             <li><a href="#services1">Services</a></li>
             <li><a href="#about1">About</a></li>
-            <li><a href="#projects1">Project</a></li>
+            <li><a href="#projects1">Projects</a></li>
             <li><a href="#contact1">Contact</a></li>
         </ul>
         <p class="location">
-            TVM | Vellarada | Anappara
+            <i class="fa-solid fa-location-dot"></i> TVM | Vellarada | Anappara
         </p>
         <p class="copyright">
-            &copy; Copyright | All Rights Reserved
+            &copy; 2026 Sajeesh Alexandar &mdash; All Rights Reserved
         </p>
     </footer>
 
     <script>
+        /* ---- Mobile nav ---- */
         const menuIcon = document.querySelector("#menu-bar");
         const navbar = document.querySelector("#navbar1");
 
@@ -389,7 +512,6 @@
             }
         });
 
-        // Close the mobile menu after a nav link is clicked
         document.querySelectorAll("#navbar1 a").forEach(link => {
             link.addEventListener("click", () => {
                 navbar.classList.remove("active");
@@ -398,7 +520,59 @@
             });
         });
 
-        // Contact Form Submission Handler
+        /* ---- Active nav highlight on scroll ---- */
+        const sections = document.querySelectorAll("section[id]");
+        const navLinks = document.querySelectorAll(".navbar a");
+        window.addEventListener("scroll", () => {
+            const scrollY = window.scrollY + 120;
+            sections.forEach(sec => {
+                if (scrollY >= sec.offsetTop && scrollY < sec.offsetTop + sec.offsetHeight) {
+                    navLinks.forEach(a => a.classList.remove("active-link"));
+                    const link = document.querySelector(`.navbar a[href="#${sec.id}"]`);
+                    if (link) link.classList.add("active-link");
+                }
+            });
+        });
+
+        /* ---- Typing effect ---- */
+        const typingEl = document.querySelector(".typing-text");
+        const roles = ["Web Developer", "Full Stack Dev", "UI Designer", "Django Expert"];
+        let ri = 0, ci = 0, deleting = false;
+        function typeLoop() {
+            const word = roles[ri];
+            typingEl.textContent = deleting ? word.slice(0, ci--) : word.slice(0, ci++);
+            if (!deleting && ci === word.length + 1) { deleting = true; setTimeout(typeLoop, 1200); return; }
+            if (deleting && ci < 0) { deleting = false; ri = (ri + 1) % roles.length; }
+            setTimeout(typeLoop, deleting ? 60 : 110);
+        }
+        typeLoop();
+
+        /* ---- Scroll-reveal for project cards (IntersectionObserver) ---- */
+        const revealItems = document.querySelectorAll(".content, .skill-card, .service-box, .language-item");
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add("revealed");
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.12 });
+        revealItems.forEach(el => observer.observe(el));
+
+        /* ---- Language progress bar animation ---- */
+        const progObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.querySelectorAll(".progress").forEach(bar => {
+                        bar.style.width = bar.getAttribute("data-width") || bar.style.width;
+                        bar.classList.add("animated");
+                    });
+                }
+            });
+        }, { threshold: 0.4 });
+        document.querySelectorAll(".language-box").forEach(el => progObserver.observe(el));
+
+        /* ---- Contact Form ---- */
         const contactForm = document.getElementById("contactForm");
         const submitBtn = document.getElementById("submitBtn");
         const formStatus = document.getElementById("formStatus");
@@ -414,55 +588,47 @@
                 const message = document.getElementById("message").value.trim();
 
                 if (!fullname || !email || !message) {
-                    formStatus.style.display = "block";
-                    formStatus.className = "form-status error";
-                    formStatus.innerHTML = '<i class="fa-solid fa-circle-exclamation"></i> Please fill in your name, email, and message.';
+                    showStatus("error", '<i class="fa-solid fa-circle-exclamation"></i> Please fill in your name, email, and message.');
                     return;
                 }
 
-                // Loading State
                 const originalBtnText = submitBtn.value;
                 submitBtn.disabled = true;
                 submitBtn.value = "Sending...";
-                formStatus.style.display = "block";
-                formStatus.className = "form-status loading";
-                formStatus.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> Sending your message...';
+                showStatus("loading", '<i class="fa-solid fa-spinner fa-spin"></i> Sending your message...');
 
-                // Determine API endpoint
-                const API_URL = window.PORTFOLIO_API_URL || 
+                const API_URL = window.PORTFOLIO_API_URL ||
                     (window.location.protocol === 'file:' ? 'http://localhost:5000/api/contact' : '/api/contact');
 
                 try {
                     const response = await fetch(API_URL, {
                         method: 'POST',
-                        headers: {
-                            'Content-Type': 'application/json',
-                            'Accept': 'application/json'
-                        },
+                        headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
                         body: JSON.stringify({ fullname, email, phone, subject, message })
                     });
-
                     const data = await response.json().catch(() => null);
 
                     if (response.ok && data && data.success) {
-                        formStatus.className = "form-status success";
-                        formStatus.innerHTML = '<i class="fa-solid fa-circle-check"></i> ' + 
-                            (data.message || 'Thank you! Your message has been sent successfully. A confirmation email has also been sent to your inbox.');
+                        showStatus("success", '<i class="fa-solid fa-circle-check"></i> ' +
+                            (data.message || 'Message sent! A confirmation email has been sent to your inbox.'));
                         contactForm.reset();
                     } else {
-                        const errMsg = (data && data.message) ? data.message : `Unable to send message (Status: ${response.status}).`;
-                        throw new Error(errMsg);
+                        throw new Error((data && data.message) ? data.message : `Error ${response.status}`);
                     }
                 } catch (err) {
-                    console.error('Contact form submission error:', err);
-                    formStatus.className = "form-status error";
-                    formStatus.innerHTML = '<i class="fa-solid fa-triangle-exclamation"></i> ' + 
-                        (err.message || 'Something went wrong while sending your message. Please try again or reach out directly to sajeeshalexander@gmail.com.');
+                    showStatus("error", '<i class="fa-solid fa-triangle-exclamation"></i> ' +
+                        (err.message || 'Something went wrong. Please try again or email sajeeshalexander@gmail.com.'));
                 } finally {
                     submitBtn.disabled = false;
                     submitBtn.value = originalBtnText;
                 }
             });
+        }
+
+        function showStatus(type, html) {
+            formStatus.style.display = "block";
+            formStatus.className = "form-status " + type;
+            formStatus.innerHTML = html;
         }
     </script>
 </body>

@@ -323,16 +323,17 @@
 
     <section class="contact" id="contact1">
         <h2 class="heading">Contact <span>Me</span></h2>
-        <form action="#" method="POST">
+        <form id="contactForm" method="POST">
             <div class="input-box">
-                <input type="text" name="fullname" placeholder="Full Name" required>
-                <input type="email" name="email" placeholder="Email" required>
-                <input type="tel" name="phone" placeholder="Phone Number" pattern="[0-9+\-\s]{7,15}">
-                <input type="text" name="subject" placeholder="Subject">
+                <input type="text" id="fullname" name="fullname" placeholder="Full Name" required>
+                <input type="email" id="email" name="email" placeholder="Email" required>
+                <input type="tel" id="phone" name="phone" placeholder="Phone Number" pattern="[0-9+\-\s]{7,15}">
+                <input type="text" id="subject" name="subject" placeholder="Subject">
             </div>
             <div class="input-group-2">
-                <textarea name="message" placeholder="Your Message" cols="30" rows="10" required></textarea>
-                <input type="submit" value="Send Message" class="btn">
+                <textarea id="message" name="message" placeholder="Your Message" cols="30" rows="10" required></textarea>
+                <input type="submit" id="submitBtn" value="Send Message" class="btn">
+                <div id="formStatus" class="form-status" style="display: none;" role="status"></div>
             </div>
         </form>
     </section>
@@ -396,6 +397,73 @@
                 menuIcon.classList.add("fa-bars");
             });
         });
+
+        // Contact Form Submission Handler
+        const contactForm = document.getElementById("contactForm");
+        const submitBtn = document.getElementById("submitBtn");
+        const formStatus = document.getElementById("formStatus");
+
+        if (contactForm) {
+            contactForm.addEventListener("submit", async (e) => {
+                e.preventDefault();
+
+                const fullname = document.getElementById("fullname").value.trim();
+                const email = document.getElementById("email").value.trim();
+                const phone = document.getElementById("phone").value.trim();
+                const subject = document.getElementById("subject").value.trim();
+                const message = document.getElementById("message").value.trim();
+
+                if (!fullname || !email || !message) {
+                    formStatus.style.display = "block";
+                    formStatus.className = "form-status error";
+                    formStatus.innerHTML = '<i class="fa-solid fa-circle-exclamation"></i> Please fill in your name, email, and message.';
+                    return;
+                }
+
+                // Loading State
+                const originalBtnText = submitBtn.value;
+                submitBtn.disabled = true;
+                submitBtn.value = "Sending...";
+                formStatus.style.display = "block";
+                formStatus.className = "form-status loading";
+                formStatus.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> Sending your message...';
+
+                // Determine API endpoint
+                const API_URL = window.PORTFOLIO_API_URL || 
+                    (window.location.protocol === 'file:' ? 'http://localhost:5000/api/contact' : '/api/contact');
+
+                try {
+                    const response = await fetch(API_URL, {
+                        method: 'POST',
+                        headers: {
+                            'Content-Type': 'application/json',
+                            'Accept': 'application/json'
+                        },
+                        body: JSON.stringify({ fullname, email, phone, subject, message })
+                    });
+
+                    const data = await response.json().catch(() => null);
+
+                    if (response.ok && data && data.success) {
+                        formStatus.className = "form-status success";
+                        formStatus.innerHTML = '<i class="fa-solid fa-circle-check"></i> ' + 
+                            (data.message || 'Thank you! Your message has been sent successfully. A confirmation email has also been sent to your inbox.');
+                        contactForm.reset();
+                    } else {
+                        const errMsg = (data && data.message) ? data.message : `Unable to send message (Status: ${response.status}).`;
+                        throw new Error(errMsg);
+                    }
+                } catch (err) {
+                    console.error('Contact form submission error:', err);
+                    formStatus.className = "form-status error";
+                    formStatus.innerHTML = '<i class="fa-solid fa-triangle-exclamation"></i> ' + 
+                        (err.message || 'Something went wrong while sending your message. Please try again or reach out directly to sajeeshalexander@gmail.com.');
+                } finally {
+                    submitBtn.disabled = false;
+                    submitBtn.value = originalBtnText;
+                }
+            });
+        }
     </script>
 </body>
 

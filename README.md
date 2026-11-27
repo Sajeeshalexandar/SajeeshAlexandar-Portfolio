@@ -25,7 +25,7 @@ Personal portfolio website showcasing web development projects, skills, and inte
    ```env
    PORT=5000
    EMAIL_USER=sajeeshalexander@gmail.com
-   EMAIL_PASS=jekazfmoixrixojk
+   EMAIL_PASS=<your-gmail-app-password>
    ```
 
 3. **Start the local server**:
